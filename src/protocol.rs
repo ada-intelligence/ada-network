@@ -1,0 +1,1 @@
+use serde::{Deserialize, Serialize}; #[derive(Debug, Clone, Serialize, Deserialize)] pub enum MessageType { Pattern, Request, Response, Consensus, } #[derive(Debug, Clone, Serialize, Deserialize)] pub struct Message { pub msg_type: MessageType, pub payload: Vec<u8>, }

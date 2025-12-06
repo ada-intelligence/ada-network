@@ -1,0 +1,20 @@
+[package]
+name = "ada-network"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Decentralized P2P network for Ada intelligence sharing"
+
+[dependencies]
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+libp2p = { version = "0.53", features = ["tcp", "noise", "mplex", "yamux", "gossipsub", "kad", "mdns"] }
+async-trait = "0.1"
+
+[dev-dependencies]
+tokio-test = "0.4"
